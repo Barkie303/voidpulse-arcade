@@ -1,0 +1,60 @@
+// VOIDPULSE tuning constants: arena size, palette, and every gameplay number in one place.
+export const ARENA = { width: 960, height: 600, margin: 26 };
+
+export const COLORS = {
+  void: "#05060f",
+  grid: "#14204a",
+  star: "#8fb8ff",
+  player: "#eafcff",
+  playerAccent: "#37e6ff",
+  bolt: "#bffcff",
+  enemyBolt: "#ff5d8f",
+  drifter: "#ff3df0",
+  splitter: "#ff8a1e",
+  shard: "#ffb347",
+  weaver: "#2ee6ff",
+  lancer: "#2effc4",
+  bulwark: "#a06bff",
+  hud: "#eafcff",
+  hudDim: "#7d94c9",
+  gold: "#ffd94d",
+  danger: "#ff3355",
+};
+
+export const TUNING = {
+  playerRadius: 11,
+  playerAccel: 2600,
+  playerDamping: 6.2,
+  playerMaxSpeed: 330,
+  fireRate: 9,
+  boltSpeed: 640,
+  boltRadius: 4,
+  boltLife: 1.1,
+  dashSpeed: 980,
+  dashTime: 0.16,
+  dashIframes: 0.25,
+  dashCooldown: 1.2,
+  bombStart: 2,
+  bombMax: 4,
+  bombDamage: 6,
+  startLives: 3,
+  extraLifeEvery: 75000,
+  invulnTime: 2,
+  spawnWarnTime: 0.6,
+  grazeRadius: 30,
+  grazePoints: 25,
+  streakPerMultiplier: 5,
+  multiplierMax: 9,
+  multiplierDecayTime: 4,
+  waveClearBonusPerWave: 500,
+  waveCalmTime: 2.2,
+};
+
+export const ENEMY_STATS = {
+  drifter: { hp: 1, radius: 13, speed: 105, points: 100 },
+  splitter: { hp: 3, radius: 19, speed: 72, points: 200 },
+  shard: { hp: 1, radius: 9, speed: 215, points: 50 },
+  weaver: { hp: 2, radius: 14, speed: 130, points: 250 },
+  lancer: { hp: 3, radius: 15, speed: 95, points: 300 },
+  bulwark: { hp: 14, radius: 34, speed: 34, points: 1000 },
+};

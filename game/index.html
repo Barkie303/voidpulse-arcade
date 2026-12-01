@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VOIDPULSE</title>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #02030a; }
+  #game { position: fixed; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; cursor: crosshair; }
+  #status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+</style>
+</head>
+<body>
+<canvas id="game"></canvas>
+<p id="status">VOIDPULSE, a neon arena shooter. Move with WASD or arrows, aim with the mouse, hold click to fire, Shift to dash, E for a pulse bomb. Graze enemy bolts to feed your score multiplier.</p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
